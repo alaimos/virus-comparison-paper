@@ -1,9 +1,10 @@
 library(VennDiagram)
-cov2  <- readr::read_tsv("../simulations/A549_COV2_MOI_2.tsv")
-hpiv3 <- readr::read_tsv("../simulations/A549_HPIV3.tsv")
-hrv   <- readr::read_tsv("../simulations/A549_HRV_24hpi.tsv")
-iav   <- readr::read_tsv("../simulations/A549_IAV.tsv")
-rsv   <- readr::read_tsv("../simulations/A549_RSV.tsv")
+library(dplyr)
+cov2  <- readr::read_tsv("../simulations/A549_COV2_MOI_2.tsv.gz")
+hpiv3 <- readr::read_tsv("../simulations/A549_HPIV3.tsv.gz")
+hrv   <- readr::read_tsv("../simulations/A549_HRV_24hpi.tsv.gz")
+iav   <- readr::read_tsv("../simulations/A549_IAV.tsv.gz")
+rsv   <- readr::read_tsv("../simulations/A549_RSV.tsv.gz")
 
 get.pathways <- function (d, up) {
   dd <- unique(d[,c(1, 11)])

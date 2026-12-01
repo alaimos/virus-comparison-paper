@@ -1,0 +1,10 @@
+Regulatory mechanism,Level,Source of the annotation
+Phosphorylation,Protein,"KEGG, Reactome"
+Ubiquitination,Protein,"KEGG, Reactome"
+Glycosylation,Protein,"KEGG, Reactome"
+Methylation,Protein,"KEGG, Reactome"
+Activation/Inhibition,Protein,"KEGG, Reactome"
+Binding,Protein,"KEGG, Reactome"
+ISGylation,Protein,Reactome
+Expression/Repression,DNA/RNA,"KEGG, Reactome; TransmiR 2.0 (transcription factor–microRNA)"
+microRNA regulation,RNA,"miRTarBase 8.0, miRecords (validated inhibitory microRNA–target interactions)"
