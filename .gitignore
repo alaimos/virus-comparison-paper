@@ -55,3 +55,9 @@ rsconnect/
 .Trashes
 
 
+
+# Intermediate files of the publication figures
+figures/paper/build/
+# Very large full-label plots produced by sources/signature_correlation.R
+figures/correlation/*/partial_with_titles.png
+__pycache__/

@@ -10,22 +10,22 @@ colnames(genes)[1:2] <- c("gene_name", "gene_id")
 genes$gene_id        <- as.character(genes$gene_id)
 genes                <- genes[,1:2]
 
-cov2  <- read_tsv("../simulations/A549_COV2_MOI_2.tsv")[,c(3,7)]
-hpiv3 <- read_tsv("../simulations/A549_HPIV3.tsv")[,c(3,7)]
-hrv   <- read_tsv("../simulations/A549_HRV_24hpi.tsv")[,c(3,7)]
-iav   <- read_tsv("../simulations/A549_IAV.tsv")[,c(3,7)]
-rsv   <- read_tsv("../simulations/A549_RSV.tsv")[,c(3,7)]
+cov2  <- read_tsv("../simulations/A549_COV2_MOI_2.tsv.gz")[,c(3,7)]
+hpiv3 <- read_tsv("../simulations/A549_HPIV3.tsv.gz")[,c(3,7)]
+hrv   <- read_tsv("../simulations/A549_HRV_24hpi.tsv.gz")[,c(3,7)]
+iav   <- read_tsv("../simulations/A549_IAV.tsv.gz")[,c(3,7)]
+rsv   <- read_tsv("../simulations/A549_RSV.tsv.gz")[,c(3,7)]
 colnames(cov2)  <- c("gene_id", "activity")
 colnames(hpiv3) <- c("gene_id", "activity")
 colnames(hrv)   <- c("gene_id", "activity")
 colnames(iav)   <- c("gene_id", "activity")
 colnames(rsv)   <- c("gene_id", "activity")
 
-cov2_ne  <- read_tsv("../simulations/A549_COV2_MOI_2_non_exp.txt", col_names = FALSE)
-hpiv3_ne <- read_tsv("../simulations/A549_HPIV3_non_exp.txt", col_names = FALSE)
-hrv_ne   <- read_tsv("../simulations/A549_HRV_24hpi_non_exp.txt", col_names = FALSE)
-iav_ne   <- read_tsv("../simulations/A549_IAV_non_exp.txt", col_names = FALSE)
-rsv_ne   <- read_tsv("../simulations/A549_RSV_non_exp.txt", col_names = FALSE)
+cov2_ne  <- read_tsv("../simulations/A549_COV2_MOI_2_non_exp.txt.gz", col_names = FALSE)
+hpiv3_ne <- read_tsv("../simulations/A549_HPIV3_non_exp.txt.gz", col_names = FALSE)
+hrv_ne   <- read_tsv("../simulations/A549_HRV_24hpi_non_exp.txt.gz", col_names = FALSE)
+iav_ne   <- read_tsv("../simulations/A549_IAV_non_exp.txt.gz", col_names = FALSE)
+rsv_ne   <- read_tsv("../simulations/A549_RSV_non_exp.txt.gz", col_names = FALSE)
 colnames(cov2_ne)  <- c("gene_id")
 colnames(hpiv3_ne) <- c("gene_id")
 colnames(hrv_ne)   <- c("gene_id")
